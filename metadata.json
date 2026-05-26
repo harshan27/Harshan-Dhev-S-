@@ -1,0 +1,6 @@
+{
+  "name": "Harshan's Nutritracker",
+  "description": "Premium South Indian nutrition tracking app with meal logging, recipe directory, water tracking, and smart AI food entry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
